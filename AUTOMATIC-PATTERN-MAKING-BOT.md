@@ -5,7 +5,7 @@ In an art and craft supply store there is a need for a machine that can draw dif
 **Problem definition :**
 1. Need statement: Automatic pattern making bot
 1. Designers: Ashwini, Nayana, Bhagyashree, Sadanand.
-1. Clients: Prashant Udapudi.
+1. Clients: Mr. Prashant Udapudi.
 1. Users: 
 
 | Sl.no | Questions | Answers | Objectives/ Functions/ Constraints |
